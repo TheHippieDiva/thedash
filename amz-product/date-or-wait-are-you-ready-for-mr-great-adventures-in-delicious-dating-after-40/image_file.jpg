@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+
+<!--[if IE 6]>
+<html id="ie6" xmlns="http://www.w3.org/1999/xhtml" xmlns:fb="http://www.facebook.com/2008/fbml" xmlns:og="http://opengraphprotocol.org/schema/" lang="en-US" prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb#">
+<![endif]-->
+<!--[if IE 7]>
+<html id="ie7" xmlns="http://www.w3.org/1999/xhtml" xmlns:fb="http://www.facebook.com/2008/fbml" xmlns:og="http://opengraphprotocol.org/schema/" lang="en-US" prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb#">
+<![endif]-->
+<!--[if IE 8]>
+<html id="ie8" xmlns="http://www.w3.org/1999/xhtml" xmlns:fb="http://www.facebook.com/2008/fbml" xmlns:og="http://opengraphprotocol.org/schema/" lang="en-US" prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb#">
+<![endif]-->
+<!--[if !(IE 6) | !(IE 7) | !(IE 8)  ]><!-->
+<html xmlns="http://www.w3.org/1999/xhtml" itemscope itemtype="http://schema.org/Product" xmlns:fb="http://www.facebook.com/2008/fbml" xmlns:og="http://opengraphprotocol.org/schema/" lang="en-US" prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb#">
+<!--<![endif]-->
+
+<head id="http://thedashradio.com" data-template-set="The Dash" profile="http://gmpg.org/xfn/11">
+
+<meta charset="UTF-8" />
+
+<!-- Optimized for mobiles -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!--[if IE]>
+<script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+<![endif]-->
+
+<!-- Always force latest IE rendering engine (even in intranet) & Chrome Frame -->
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+
+<title>Shop - Date or Wait: Are You Ready for Mr. Great? (Adventures in Delicious Dating After 40) - The Dash</title>
+
+<link rel="profile" href="http://gmpg.org/xfn/11" />
+
+<!-- reset, stylesheet -->
+<link rel="stylesheet" href="http://thedashradio.com/wp-content/plugins/amz-aff-v2/templates/css/reset.css" />
+
+<!-- Including CSS File -->
+<link rel="stylesheet" href="http://thedashradio.com/wp-content/plugins/amz-aff-v2/templates/css/core.css" />
+
+<!-- Including CSS shortcodes -->
+<link rel="stylesheet" href="http://thedashradio.com/wp-content/plugins/amz-aff-v2/templates/css/shortcodes.css" />
+
+<!-- Including google font-face-->
+<link href='http://fonts.googleapis.com/css?family=Open+Sans:400,700' rel='stylesheet' type='text/css'><link href='http://fonts.googleapis.com/css?family=Yanone+Kaffeesatz:400,200,300,700' rel='stylesheet' type='text/css'>
+
+<!-- Including typography File-->
+<link rel="stylesheet" href="http://thedashradio.com/wp-content/plugins/amz-aff-v2/templates/css/typography.css" />
+
+
+<!-- Facebook -->
+<link type="text/css" rel="stylesheet" media="only screen and (max-width: 810px)" href="http://thedashradio.com/wp-content/plugins/amz-aff-v2/templates/css/facebook.css" />
+
+<!-- iPad (landscape) -->
+<link type="text/css" rel="stylesheet" media="only screen and (max-width: 1024px)" href="http://thedashradio.com/wp-content/plugins/amz-aff-v2/templates/css/ipad-landscape.css" />
+<!-- iPad (portrait) -->
+<link type="text/css" rel="stylesheet" media="only screen and (max-width: 768px)" href="http://thedashradio.com/wp-content/plugins/amz-aff-v2/templates/css/ipad-portrait.css" />
+
+<!-- Iphone (landscape) -->
+<link type="text/css" rel="stylesheet" media="only screen and (max-width: 480px)" href="http://thedashradio.com/wp-content/plugins/amz-aff-v2/templates/css/iphone-landscape.css" />
+<!-- Iphone (portrait) -->
+<link type="text/css" rel="stylesheet" media="only screen and (max-width: 320px)" href="http://thedashradio.com/wp-content/plugins/amz-aff-v2/templates/css/iphone-portrait.css" />
+
+
+<!-- jquery and easing, javascript addons -->
+<script src="http://thedashradio.com/wp-content/plugins/amz-aff-v2/templates/js/jquery.min.js" type="text/javascript"></script>
+<script src="http://thedashradio.com/wp-content/plugins/amz-aff-v2/templates/js/easing.js" type="text/javascript"></script>
+
+<meta property="fb:app_id" content="414802925274204" /> 
+<meta property="og:type" content="product" /> 
+<meta property="og:title" content="Date or Wait: Are You Ready for Mr. Great? (Adventures in Delicious Dating After 40)" /> 
+<meta property="og:image" content="http://thedashradio.com/wp-content/uploads/2013/03/B00272LHQU1.jpg" /> 
+<meta property="og:description" content="Are you ready for a special man in your life again?You have a great life. But you know you'd like a  ..." /> 
+<meta property="og:url" content="http://thedashradio.com/amz-product/date-or-wait-are-you-ready-for-mr-great-adventures-in-delicious-dating-after-40/">
+<!-- Add fancyBox main JS and CSS files -->
+<script type="text/javascript" src="http://thedashradio.com/wp-content/plugins/amz-aff-v2/templates/fancybox/jquery.fancybox.js"></script>
+<link rel="stylesheet" type="text/css" href="http://thedashradio.com/wp-content/plugins/amz-aff-v2/templates/fancybox/jquery.fancybox.css" media="screen" />
+
+<!-- product details slider, addon -->
+<script src="http://thedashradio.com/wp-content/plugins/amz-aff-v2/templates/js/details-gallery.js" type="text/javascript" language="javascript"></script>
+
+<!-- init, inline javascript -->
+<script type="text/javascript">
+$(function() {
+	$('div.product-gallery').detailsGallery({
+		url: "http://thedashradio.com/wp-content/plugins/amz-aff-v2/templates/",
+		content: ".full-img",
+		children: "li",
+		bullets: true,
+		itemSize: {
+			width: 310,
+			height: 385
+		},
+		animationStart: function(){},
+		animationComplete: function(){}
+	});
+});
+</script>
+
+<!-- site, main addon -->
+<script src="http://thedashradio.com/wp-content/plugins/amz-aff-v2/templates/js/site.js" type="text/javascript" language="javascript"></script>
+
+<script type="text/javascript">
+$(function() {
+	$('body').amzStore({
+		ajaxUrl			: "http://thedashradio.com/wp-admin/admin-ajax.php",
+		layoutWidth		: "960",
+		nrProd			: 0,
+		page			: "product-details"
+	});
+});
+</script>
+
+<link rel="shortcut icon" type="image/x-icon" href="http://thedashradio.com/wp-content/plugins/amz-aff-v2/templates/images/favicon.png">
+
+
+<!-- Including CSS Dynamic code -->
+<style>
+http://thedashradio.com/wp-content/plugins/amz-aff-v2/templates/images/navigation-arrow.png</style>
+</head>
+
+<body>
+	<!-- Main loading box -->
+	<div id="main-loading">
+		<div id="loading-overlay"></div>
+		<div id="loading-box">
+			<div class="loading-text">Loading</div>
+			<div class="meter animate" style="width:86%; margin: 34px 0px 0px 7%;"><span style="width:100%"></span></div>
+		</div>
+	</div>
+	
+	<div id="wrapper">
+		<div class="header">
+			<a href="http://thedashradio.com/store" class="logo"><img src="" alt="logo" /></a>
+			
+			<form action="http://thedashradio.com/amzSearch" method="POST" class="search-panel">
+				<input name="search" type="text" class="search-box" value="Search product" onfocus="if (this.value==this.defaultValue) this.value='';" onblur="if (this.value=='') this.value=this.defaultValue;" />
+				<input type="image" src="http://thedashradio.com/wp-content/plugins/amz-aff-v2/templates/images/btn-search.png" class="search-btn" />
+			</form>
+			
+			<div class="shop-panel" id="shop-cart">
+				<div id="shop-status"></div>				<a href="http://thedashradio.com/amzCart" class="shop-icon">
+					<img src="http://thedashradio.com/wp-content/plugins/amz-aff-v2/templates/images/shop-icon.png" alt="shop panel" />
+				</a>
+			</div>
+		</div>
+		
+		
+		<div class="masthead"><ul class="main-nav"><li id="menu-item-521" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-521"><a href="http://thedashradio.com/">Home</a></li>
+<li id="menu-item-699" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-699"><a href="http://thedashradio.com/amz-product-categ/hardcover/">Hardcover</a>
+<ul class="sub-menu">
+	<li id="menu-item-692" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-692"><a href="http://thedashradio.com/amz-product-categ/paperback/">Paperback</a></li>
+	<li id="menu-item-694" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat current-product-ancestor current-menu-parent current-product-parent menu-item-694"><a href="http://thedashradio.com/amz-product-categ/kindle-edition/">Kindle Edition</a></li>
+</ul>
+</li>
+<li id="menu-item-693" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-693"><a href="http://thedashradio.com/amz-product-categ/home-office/">Home Office</a></li>
+<li id="menu-item-697" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-697"><a href="http://thedashradio.com/amz-product-categ/electronics/">Electronics</a>
+<ul class="sub-menu">
+	<li id="menu-item-695" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-695"><a href="http://thedashradio.com/amz-product-categ/personal-computers/">Personal Computers</a></li>
+	<li id="menu-item-696" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-696"><a href="http://thedashradio.com/amz-product-categ/wireless-phone-accessory/">Wireless Phone Accessory</a></li>
+</ul>
+</li>
+<li id="menu-item-1008" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1008"><a title="Dash Merchandise" href="http://thedashradio.com/merch/">Dash Merchandise</a></li>
+</ul><div style="clear:both"></div></div>		
+		 
+<!-- start the page loop -->
+
+<ul class='breadcrums'>
+<li><a href="">Home</a></li>
+<li><a href="http://thedashradio.com/amz-product-categ/kindle-edition/">Kindle Edition</a></li>
+<li class="current">Date or Wait: Are You Ready for Mr. Great? (Adventures in Delicious Dating After 40)</li>
+</ul>
+<div class="all-content product_page">
+
+	<div class="main-left">
+		<ul class="all-widgets">
+	<li id="amazon-category-entries-3" class="widget widget_amazon_category_entries"><div class="menu-widget"><div id="categ-menu-widget"><h2 class="widgettitle">Categories</h2><div class="filter-categories">	<div class="filter-wrapper">		<ul><li><a class="text-overflow"  href="http://thedashradio.com/amz-product-categ/wireless-phone-accessory/" rel="wireless-phone-accessory">Wireless Phone Accessory (5)</a></li><li><a class="text-overflow"  href="http://thedashradio.com/amz-product-categ/spiral-bound/" rel="spiral-bound">Spiral-bound (4)</a></li><li><a class="text-overflow"  href="http://thedashradio.com/amz-product-categ/software/" rel="software">Software (7)</a></li><li><a class="text-overflow"  href="http://thedashradio.com/amz-product-categ/personal-computers/" rel="personal-computers">Personal Computers (5)</a></li><li><a class="text-overflow"  href="http://thedashradio.com/amz-product-categ/perfect-paperback/" rel="perfect-paperback">Perfect Paperback (2)</a></li><li><a class="text-overflow"  href="http://thedashradio.com/amz-product-categ/paperback/" rel="paperback">Paperback (45)</a></li><li><a class="text-overflow"  href="http://thedashradio.com/amz-product-categ/office-chair/" rel="office-chair">Office Chair (3)</a></li><li><a class="text-overflow"  href="http://thedashradio.com/amz-product-categ/kindle-edition/" rel="kindle-edition">Kindle Edition (7)</a></li><li><a class="text-overflow"  href="http://thedashradio.com/amz-product-categ/home-office/" rel="home-office">Home Office (10)</a></li><li><a class="text-overflow"  href="http://thedashradio.com/amz-product-categ/hardcover/" rel="hardcover">Hardcover (4)</a></li><li><a class="text-overflow"  href="http://thedashradio.com/amz-product-categ/electronics/" rel="electronics">Electronics (1)</a></li><li><a class="text-overflow"  href="http://thedashradio.com/amz-product-categ/books/" rel="books">Books (0)</a></li>		</ul>		<a href="#" class="filter-arrow"></a>	</div></div></div></div><li id="text-12" class="widget widget_text"><h2 class="widgettitle">Lightning Deals</h2>
+			<div class="textwidget"><OBJECT classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://fpdownload.macromedia.com/get/flashplayer/current/swflash.cab" id="Player_70dc2940-a427-4a6e-83c5-45b3a4c3a19b"  WIDTH="160px" HEIGHT="400px"> <PARAM NAME="movie" VALUE="http://ws.amazon.com/widgets/q?ServiceVersion=20070822&MarketPlace=US&ID=V20070822%2FUS%2Fwwwthedashrad-20%2F8009%2F70dc2940-a427-4a6e-83c5-45b3a4c3a19b&Operation=GetDisplayTemplate"><PARAM NAME="quality" VALUE="high"><PARAM NAME="bgcolor" VALUE="#FFFFFF"><PARAM NAME="allowscriptaccess" VALUE="always"><embed src="http://ws.amazon.com/widgets/q?ServiceVersion=20070822&MarketPlace=US&ID=V20070822%2FUS%2Fwwwthedashrad-20%2F8009%2F70dc2940-a427-4a6e-83c5-45b3a4c3a19b&Operation=GetDisplayTemplate" id="Player_70dc2940-a427-4a6e-83c5-45b3a4c3a19b" quality="high" bgcolor="#ffffff" name="Player_70dc2940-a427-4a6e-83c5-45b3a4c3a19b" allowscriptaccess="always"  type="application/x-shockwave-flash" align="middle" height="400px" width="160px"></embed></OBJECT> <NOSCRIPT><A HREF="http://ws.amazon.com/widgets/q?ServiceVersion=20070822&MarketPlace=US&ID=V20070822%2FUS%2Fwwwthedashrad-20%2F8009%2F70dc2940-a427-4a6e-83c5-45b3a4c3a19b&Operation=NoScript">Amazon.com Widgets</A></NOSCRIPT></div>
+		</li>
+<li id="text-13" class="widget widget_text"><h2 class="widgettitle">What You Like</h2>
+			<div class="textwidget"><script type="text/javascript"><!--
+amazon_ad_tag = "wwwthedashrad-20"; amazon_ad_width = "160"; amazon_ad_height = "600";//--></script>
+<script type="text/javascript" src="http://www.assoc-amazon.com/s/ads.js"></script></div>
+		</li>
+</ul>	</div>
+	
+	<div class="main-right">
+
+		<!-- .main-content --> 
+		<div class="main-content">
+			<h1 class="page-title">Date or Wait: Are You Ready for Mr. Great? (Adventures in Delicious Dating After 40)</h1>
+			<h2 class="price">Free</h2>
+			<div style="clear:both"></div>
+			
+			<div class="add-cart-box-details">
+				<a href="http://thedashradio.com/amzRedirect/1613" target="_blank" class="add-cart directCheckout detail-cart" rel="nofollow" title="B00272LHQU|1613"><img src="http://thedashradio.com/wp-content/plugins/amz-aff-v2/templates/images/checkout.png" /></a>			</div>
+			<div class="html-content" style="min-height: 400px;">
+				<div class="shareBox">
+					<a href="http://pinterest.com/pin/create/button/?url=http://thedashradio.com/amz-product/date-or-wait-are-you-ready-for-mr-great-adventures-in-delicious-dating-after-40/&media=http://thedashradio.com/wp-content/uploads/2013/03/B00272LHQU1.jpg" onclick="window.open(this.href); return false;" class="btn-share the_pinterest"></a>
+					<a href="http://www.linkedin.com/shareArticle?mini=true&url=http://thedashradio.com/amz-product/date-or-wait-are-you-ready-for-mr-great-adventures-in-delicious-dating-after-40/&title=Date or Wait: Are You Ready for Mr. Great? (Adventures in Delicious Dating After 40)" class="btn-share the_linkedin"></a>
+					<a href="https://plus.google.com/share?url=http://thedashradio.com/amz-product/date-or-wait-are-you-ready-for-mr-great-adventures-in-delicious-dating-after-40/" class="btn-share the_google"></a>
+					<a href="http://twitter.com/home?status=Date or Wait: Are You Ready for Mr. Great? (Adventures in Delicious Dating After 40)+http://thedashradio.com/amz-product/date-or-wait-are-you-ready-for-mr-great-adventures-in-delicious-dating-after-40/" class="btn-share the_twitter"></a>
+					<a href="http://www.facebook.com/share.php?u=http://thedashradio.com/amz-product/date-or-wait-are-you-ready-for-mr-great-adventures-in-delicious-dating-after-40/&title=Date or Wait: Are You Ready for Mr. Great? (Adventures in Delicious Dating After 40)" class="btn-share the_facebook"></a>
+				</div>
+				
+				<div class="product-gallery">
+					<div class="full-img">
+						<a href="http://thedashradio.com/wp-content/uploads/2013/03/B00272LHQU1.jpg" class="lightbox"><img src="http://thedashradio.com/wp-content/plugins/amz-aff-v2//thumb.php?src=http://thedashradio.com/wp-content/uploads/2013/03/B00272LHQU1.jpg&w=310&h=385&zc=2" width="310" height="385" /></a>
+					</div>
+					<div class="thumb-navigation">
+						<a href="#" class="nav-arrow" id="prev"></a>
+						<a href="#" class="nav-arrow" id="next"></a>
+						
+						<div class="container">
+							<ul>
+								<li class="on"><a href="http://thedashradio.com/wp-content/plugins/amz-aff-v2//thumb.php?src=http://thedashradio.com/wp-content/uploads/2013/03/B00272LHQU1.jpg&w=310&h=385&zc=2##http://thedashradio.com/wp-content/uploads/2013/03/B00272LHQU1.jpg"><img src="http://thedashradio.com/wp-content/plugins/amz-aff-v2//thumb.php?src=http://thedashradio.com/wp-content/uploads/2013/03/B00272LHQU1.jpg&w=48&h=44&zc=2" /></a></li>							</ul>
+						</div>
+					</div>
+				</div>
+				<div class="detailspage">
+Are you ready for a special man in your life again?<br /><br />You have a great life. But you know you'd like a special man to share it. You think you're ready to date, but you haven't done it in a while.<br /><br />"Date or Wait: Are You Ready for Mr. Great?" is full of lessons, stories, insights and advice from a fellow midlife woman -- the Dating Goddess -- who dated 91 men in 3.5 years after her 20-year marriage dissolved.<br /><br />You'll see how having an accepting and curious attitude can turn virtually any encounter into an interesting adventure -- and even if it's not, there's a lesson for you. You'll see how you can embrace this time in your life as an opportunity to meet "treasures" even if those men don't turn into romantic relationships.<br /><br />Dating again after a long absence can create fear and trepidation. The Dating Goddess helps you understand what to expect with midlife dating through her stories of her experiences and epiphanies so you can experience dating with your eyes and heart wide open. You'll learn how to attract interesting men and avoid those who aren't interested in you.<br /><br />Since the last time you've dated, some things have changed, others haven't. The Dating Goddess gives you the scoop on what you need to know, what's changed since you last dated, and how to navigate inevitable bumps in the road. She'll help you embrace dating in midlife with a sense of adventure and encouragement, even when you don't meet Mr. Great on your first date -- or maybe even first dozen dates.<br /><br />Learn from someone who has approached reentering the dating pool with verve, humor, and a unique perspective. You'll enjoy your "date" with this book, learn some new things, reinforce others, and get started on your journey with vigor.<br /><br />What should you consider before you actually start dating full bore? Even if you've reentered the dating world, this will give you a foundation of attitude and philosophy to make your adventure more fulfilling.<br /><br />Sample chapters:<br /> From hurt to flirt<br /> Dating is like Baskin-Robbins<br /> You've got to kiss a lot of...princes!<br /> What's your definition of dating success?<br /> Are you open to receiving?<br /> Dating: A self-designed personal-growth workshop<br /> Hands-on dating research<br /> Being present to the presents<br /> Being aggressively single<br /> Approaching dating like a buffet<br /> Is Brad Pitt ruining your love life?<br /> Treasures can come in dented packages<br /><br /><br />Rave Reviews<br /><br />"I really, really enjoyed 'Date or Wait' quite a bit. I highly recommend that you check it out. [This book] isn't just good advice for dating, but for doing anything that you might find challenging, terrifying, but ultimately rewarding."--Jeff Mac, Manslations.com<br /><br />"This book is perfectly suited for someone who hasn't dated in a long time and needs encouragement, direction and a little push. Dating Goddess presents very convincingly that before long, and with the right attitude a woman of any age -- if she chooses -- can be dating multiple suitors. All the while remaining true to herself. 'Date or Wait: Are you ready for Mr. Great' has much to offer. It's a fun, lighthearted read with chapters of real substance sprinkled with fun." --The Seductress Within<br /><br /><br /><br />From the Foreword: "The Dating Goddess has provided a rare gem in 'Date or Wait.' She offers fresh ideas on a topic that has been around as long as people have been seeking love. She blends her practical ideas, thoughtful insights and playful humor to make 'Date or Wait' a fun, thought provoking read. Don't delay having your first 'date' with the Dating Goddess. I promise that you'll want more and more of this gifted writer's work." --Susan Page, author of 'If I'm So Wonderful Why Am I Still Single?'<br /><br />"This is the perfect book to build a bridge across that chasm known as the Gender Gap. Not only does it offer plenty of advice to women about how to survive the dating world, it gives guys great insight into what that person sitting across the table at the restaurant is actually thinking and wanting."-- Craig Tomashoff
+</div>
+			<!--/ .main-content --> 
+						</div>
+		
+			
+			<br />
+			<h1>Other products</h1>
+			<div class="separator" style="margin-top: 0px;"></div>
+			
+			<ul class="list-products">
+									<li >
+						<a href="http://thedashradio.com/amz-product/brownline-2013-daily-planner-twin-wire-black-8-x-5-inches-cb634w-blk-13/" class="big-img">
+							<img src="http://thedashradio.com/wp-content/plugins/amz-aff-v2/thumb.php?src=http://thedashradio.com/wp-content/uploads/2013/02/B008ARDF341.jpg&w=137&h=100&zc=2" alt="Brownline 2013 Daily Planner, Twin-Wire, Black, 8 x 5 Inches (CB634W.BLK-13)" />
+						</a>
+						<h2><a class="text-overflow" href="http://thedashradio.com/amz-product/brownline-2013-daily-planner-twin-wire-black-8-x-5-inches-cb634w-blk-13/">Brownline 2013 Daily Planner, Twin-Wire, Black, 8 x 5 Inches (CB634W.BLK-13)</a></h2>
+					</li>
+									<li >
+						<a href="http://thedashradio.com/amz-product/seo-made-simple-third-edition-strategies-for-dominating-the-worlds-largest-search-engine/" class="big-img">
+							<img src="http://thedashradio.com/wp-content/plugins/amz-aff-v2/thumb.php?src=http://thedashradio.com/wp-content/uploads/2013/02/14818380671.jpg&w=137&h=100&zc=2" alt="SEO Made Simple (Third Edition): Strategies for Dominating the World's Largest Search Engine" />
+						</a>
+						<h2><a class="text-overflow" href="http://thedashradio.com/amz-product/seo-made-simple-third-edition-strategies-for-dominating-the-worlds-largest-search-engine/">SEO Made Simple (Third Edition): Strategies for Dominating the World&#8217;s Largest Search Engine</a></h2>
+					</li>
+									<li >
+						<a href="http://thedashradio.com/amz-product/first-rate-first-dates-increasing-the-chances-of-a-second-date/" class="big-img">
+							<img src="http://thedashradio.com/wp-content/plugins/amz-aff-v2/thumb.php?src=http://thedashradio.com/wp-content/uploads/2013/03/19300393951.jpg&w=137&h=100&zc=2" alt="First-Rate First Dates: Increasing the Chances of a Second Date" />
+						</a>
+						<h2><a class="text-overflow" href="http://thedashradio.com/amz-product/first-rate-first-dates-increasing-the-chances-of-a-second-date/">First-Rate First Dates: Increasing the Chances of a Second Date</a></h2>
+					</li>
+									<li >
+						<a href="http://thedashradio.com/amz-product/novatel-wireless-mifi-2200-3g-mobile-wifi-hotspot-modem-flashed-to-verizon-wireless/" class="big-img">
+							<img src="http://thedashradio.com/wp-content/plugins/amz-aff-v2/thumb.php?src=http://thedashradio.com/wp-content/uploads/2013/02/B003JUBQE21.jpg&w=137&h=100&zc=2" alt="Novatel Wireless MiFi 2200 3G Mobile WiFi Hotspot Modem, flashed to Verizon Wireless" />
+						</a>
+						<h2><a class="text-overflow" href="http://thedashradio.com/amz-product/novatel-wireless-mifi-2200-3g-mobile-wifi-hotspot-modem-flashed-to-verizon-wireless/">Novatel Wireless MiFi 2200 3G Mobile WiFi Hotspot Modem, flashed to Verizon Wireless</a></h2>
+					</li>
+									<li style="margin-right: 0px;">
+						<a href="http://thedashradio.com/amz-product/tales-of-the-revolution-true-stories-of-people-who-are-poking-the-box-and-making-a-difference/" class="big-img">
+							<img src="http://thedashradio.com/wp-content/plugins/amz-aff-v2/thumb.php?src=http://thedashradio.com/wp-content/uploads/2013/02/B004TTHL461.jpg&w=137&h=100&zc=2" alt="Tales of the Revolution: True Stories of People who are Poking the Box and Making a Difference" />
+						</a>
+						<h2><a class="text-overflow" href="http://thedashradio.com/amz-product/tales-of-the-revolution-true-stories-of-people-who-are-poking-the-box-and-making-a-difference/">Tales of the Revolution: True Stories of People who are Poking the Box and Making a Difference</a></h2>
+					</li>
+							</ul>
+			<div style="clear: both;"></div>
+					
+			<br />
+			<h1>Product comment</h1>
+			<div class="separator" style="margin-top: 0px; margin-bottom: 15px;"></div>
+			
+			<div class="fb-comments" data-href="http://thedashradio.com/amz-product/tales-of-the-revolution-true-stories-of-people-who-are-poking-the-box-and-making-a-difference/" data-num-posts="5"></div>
+				</div>
+	</div>
+</div>
+	<!-- .footer --> 
+	<div class="footer">
+							</div>
+	<!--/ .footer --> 
+	<div style="clear: both;"></div>
+	
+</div>
+
+<!-- Place this render call where appropriate -->
+<script type="text/javascript">
+	(function() {
+		var po = document.createElement('script'); po.type = 'text/javascript'; po.async = true;
+		po.src = 'https://apis.google.com/js/plusone.js';
+		var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(po, s);
+	})();
+</script>
+<div id="fb-root"></div>
+<script type="text/javascript">
+window.fbAsyncInit = function() {
+	FB.init({
+		appId   : '414802925274204'
+	});
+	
+	/* Init fb Resize window */
+    FB.Canvas.setAutoGrow();
+};
+(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = "//connect.facebook.net/en_EN/all.js#xfbml=1&appId=414802925274204";
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));</script>
+</body>
+</html>

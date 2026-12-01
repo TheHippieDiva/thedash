@@ -1,0 +1,42 @@
+# invoke rewrite engine
+RewriteEngine On
+RewriteBase /scraping/files/live/thedashradio.com_thedashradio_gmail.com_k8xoqpk3gz5/
+
+Options -Indexes
+<IfModule mod_negotiation.c>
+	Options -MultiViews
+</IfModule>
+
+# redirect all extension to html
+RewriteCond %{QUERY_STRING} ^$
+RewriteRule ^(.*)\.shtml$ $1.html [L,NC,R=301]
+RewriteCond %{QUERY_STRING} ^$
+RewriteRule ^(.*)\.phtml$ $1.html [L,NC,R=301]
+RewriteCond %{QUERY_STRING} ^$
+RewriteRule ^(.*)\.htm$ $1.html [L,NC,R=301]
+RewriteCond %{QUERY_STRING} ^$
+RewriteRule ^(.*)\.php$ $1.html [L,NC,R=301]
+RewriteCond %{QUERY_STRING} ^$
+RewriteRule ^(.*)\.aspx$ $1.html [L,NC,R=301]
+RewriteCond %{QUERY_STRING} ^$
+RewriteRule ^(.*)\.asp$ $1.html [L,NC,R=301]
+RewriteCond %{QUERY_STRING} ^$
+RewriteRule ^(.*)\.jsp$ $1.html [L,NC,R=301]
+
+# Add a trailing slash (/) to a URL
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_URI} !\.[A-Za-z0-9]*$
+RewriteRule .*[^/]$ %{REQUEST_URI}/ [L,R=301]
+
+# Create pretty URLs
+RewriteRule ^([^/]+)/$ $1.html
+RewriteRule ^([^/]+)/([^/]+)/$ $1/$2.html
+RewriteRule ^([^/]+)/([^/]+)/([^/]+)/$ $1/$2/$3.html
+RewriteRule ^([^/]+)/([^/]+)/([^/]+)/([^/]+)/$ $1/$2/$3/$4.html
+RewriteRule ^([^/]+)/([^/]+)/([^/]+)/([^/]+)/([^/]+)/$ $1/$2/$3/$4/$5.html
+RewriteRule ^([^/]+)/([^/]+)/([^/]+)/([^/]+)/([^/]+)/([^/]+)/$ $1/$2/$3/$4/$5/$6.html
+RewriteRule ^([^/]+)/([^/]+)/([^/]+)/([^/]+)/([^/]+)/([^/]+)/([^/]+)/$ $1/$2/$3/$4/$5/$6/$7.html
+
+RewriteRule ^index.html$ /scraping/files/live/thedashradio.com_thedashradio_gmail.com_k8xoqpk3gz5/ [L,R=301]
+RewriteRule ^bob\-adams\-the\-dashs\-tax\-guru\-on\-playing\-the\-game\/bit\.ly\/dashtaxes$.html /scraping/files/live/thedashradio.com_thedashradio_gmail.com_k8xoqpk3gz5/bob-adams-the-dashs-tax-guru-on-playing-the-game/bit-ly/dashtaxes/ [L,R=301]
+RewriteRule ^free\-advertising\-ideas\-for\-home\-business\/www\.google\.com\/placesforbusiness$.html /scraping/files/live/thedashradio.com_thedashradio_gmail.com_k8xoqpk3gz5/free-advertising-ideas-for-home-business/www-google-com/placesforbusiness/ [L,R=301]

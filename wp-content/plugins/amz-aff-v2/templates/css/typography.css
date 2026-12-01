@@ -1,0 +1,235 @@
+body {
+	line-height: 24px;
+	font-family: Arial, sanserif;
+}
+h1 {
+	font: normal 18px 'Open Sans', Arial, sanserif;
+	color: #484848;
+}
+h2 {
+	font: normal 31px 'Open Sans', Arial, sanserif;
+	color: #ff9900;
+}
+h3 {
+	font: normal 12px 'Open Sans', Arial, sanserif;
+	color: #484848;
+}
+del {
+	font-size: 80%;
+	color: #dadada;
+	text-decoration: line-through;
+}
+.header .search-panel .search-box {
+	color: #484848;
+	font: normal 12px Arial;
+}
+.header .shop-panel #shop-status {
+	color: #fff;
+	font: normal 10px Arial;
+}
+.main-content .html-content .detailspage {
+	font: normal 13px Arial, sanserif;
+	color: #484848;
+	line-height: 1.5;
+}
+.main-content h1 {
+	font: normal 14px 'Open Sans', Arial, sanserif;
+	color: #ff9900;
+}
+.main-content .html-content ul {
+	font: normal 13px Arial, sanserif;
+}
+.main-content  .filter-container .filter-categories {
+	color: #484848;
+}
+.main-content .ajaxResponse  .filter-container .filter-categories h1 {
+	color: #ff9900;
+}
+.main-content .filter-container  .filter-categories ul li a {
+	text-decoration: none;
+	color: #656565;
+	font-size: 12px;
+}
+.main-content .filter-container  .filter-categories ul li a.on, .main-content .filter-container  .filter-categories ul li a:hover {
+	text-decoration: underline;
+	color: #ff9900;
+}
+.main-content .list-products li h2 a {
+	font: normal 12px Arial;
+	text-decoration: none;
+	color: #004B91;
+}
+.main-content .list-products li h2 a:hover {
+	text-decoration: underline;
+	color: #ff9900;
+}
+.main-content .list-products li h3.price {
+	color: #484848;
+	font: normal 12px Arial;
+}
+.main-content .paging .navigation {
+	font: normal 12px Arial;
+	color: #7f7f7f;
+}
+.main-content .paging .index {
+	font: normal 12px Arial;
+	color: #7f7f7f;
+}
+.main-content .html-content a {
+	font: normal 13px Arial, sanserif;
+	color: #ff9900;
+	text-decoration: none;
+}
+.main-content h1.page-title {
+	font: normal 18px 'Open Sans', Arial, sanserif;
+	color: #484848;
+}
+.main-content h2.page-sub-title {
+	font: normal 14px 'Open Sans', Arial, sanserif;
+	color: #ff9900;
+}
+.main-content h2.price {
+	font: normal 31px 'Open Sans', Arial, sanserif;
+	color: #ff9900;
+}
+.main-content h1.shop-title {
+	font: normal 18px 'Open Sans', Arial, sanserif;
+	color: #ff9900;
+	text-transform: uppercase;
+}
+.shop-cart  table tr td h1 {
+	font: normal 14px 'Open Sans', Arial, sanserif;
+	color: #656565;
+	text-transform: uppercase;
+}
+.shop-cart  table tr td {
+	font: normal 12px Arial;
+	color: #656565;
+}
+.subtotal {
+	font: normal 14px 'Open Sans', Arial, sanserif;
+	color: #ff9900;
+	text-transform: uppercase;
+}
+.home-categ-block h2 {
+	color: #ff9900;
+	font: 17px Arial, sanserif;
+}
+.home-categ-block h2 a {
+	color: #ff9900;
+	text-decoration: none;
+}
+.home-categ-block a.see-all {
+	font: normal 12px Arial;
+	color: #555555;
+	text-decoration: none;
+}
+.home-categ-block a.see-all:hover {
+	color: #E47911;
+}
+.home-categ-block a.see-all span {
+	color: #E47911;
+}
+ul.breadcrums li {	
+	font: normal 11px Arial;
+	color: #004B91;
+}
+ul.breadcrums li a {
+	text-decoration: none;
+	color: #E47911;
+}
+ul.breadcrums li a:hover {
+	color: #004B91;
+	text-decoration: underline;
+}
+.main-left #menu-widget h1 {
+	font: normal 14px Arial, sanserif;
+	color: #484848;
+}
+.custom-widget h1 {
+	font: normal 14px Arial, sanserif;
+	color: #484848;
+}
+.custom-widget p {
+	font: italic 11px Arial;
+	color: #484848;
+	line-height: 18px;
+}
+#categ-menu-widget ul > li:hover > a, #categ-menu-widget ul > li:target > a {
+	color: #344bb6;
+}
+.main-left h2.widgettitle {
+	font: normal 18px 'Open Sans', Arial, sanserif;
+	color: #484848;
+}
+.main-left .menu li > a {
+	color: #fff;
+	font: bold 12px Arial, sans-serif;
+	text-decoration: none;
+}
+.main-left .menu > li:hover > a, .main-left .menu > li:target > a {
+	color: #ff9900;
+}
+.main-left .menu ul li a {
+	color: #666666;
+	font-weight: normal;
+	font-size: 11px;
+}
+.main-left .menu ul li:hover a {
+	color: #ff9900;
+}
+.main-left .menu ul li > a span {
+	color: #797979;
+}
+.main-left .menu ul em {
+	color: #a6a6a6;
+	font: normal 10px/32px Arial, sans-serif;
+}
+.bestseller h3 {
+    font: 12px Arial;
+	color: #004B91;
+	height: 20px; 
+	display: block;
+	padding-top: 5px;
+}
+.bestseller h3 a {
+	color: #004B91;
+    text-decoration: none;
+}
+.bestseller h3 a:hover {
+	color: #ff9900;
+}
+.bestseller h4 {
+	color: #484848;
+    font: 12px Arial;
+}
+.bestseller p {
+	font: normal 12px Arial;
+}
+.cat-title {
+	font-size: 22px;
+}
+.main-nav > li > a {
+	color: #fff;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	text-decoration: none;
+}
+.main-nav > li:hover > a {
+	color: #484848;
+}
+.main-nav > li > ul > li > a {
+	text-decoration: none;
+	color: #484848;
+	font-size: 12px;
+}
+.main-nav > li > ul > li a:hover {
+	color: #484848;
+}
+
+#categ-menu-widget ul li > a {
+	color: #797979;
+	font: normal 12px Arial, sans-serif;
+	text-decoration: none;
+	line-height: 34px;
+}
